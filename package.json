@@ -1,0 +1,27 @@
+{
+  "name": "demo-e2e-demoblaze",
+  "version": "1.0.0",
+  "description": "e2e automation testing project with playwright-bb",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx bddgen && npx playwright test",
+    "test:ui": "npx bddgen && npx playwright test --ui",
+    "generate:report": "tsx config/reporter.ts" 
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "@types/node": "^22.15.30",
+    "dotenv": "^16.5.0",
+    "multiple-cucumber-html-reporter": "^3.9.2",
+    "playwright": "^1.56.1",
+    "playwright-bdd": "^8.3.0",
+    "tsx": "^4.20.5",
+    "typescript": "^5.8.3"
+  },
+  "dependencies": {
+    "date-fns": "^4.1.0"
+  }
+}
